@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<!--
+  Task 1: Fundamentals of the World Wide Web
+  This page explains: Internet Overview, Network Concepts, URL Structure,
+  Domain Names, Browsers & Servers, Website Working Principle,
+  Client-side vs Server-side scripting.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Web Technology Fundamentals</title>
+<link rel="stylesheet" href="task1.css">
+</head>
+<body>
+
+<header>
+  <h1>Understanding the World Wide Web</h1>
+  <p>A beginner's guide prepared for our institution's new website</p>
+</header>
+
+<nav>
+  <a href="#internet">Internet</a>
+  <a href="#network">Network Basics</a>
+  <a href="#url">URL</a>
+  <a href="#domain">Domain Name</a>
+  <a href="#browserserver">Browser &amp; Server</a>
+  <a href="#working">How a Website Works</a>
+  <a href="#clientserver">Client vs Server Scripting</a>
+</nav>
+
+<section id="internet">
+  <h2>1. Internet Overview</h2>
+  <p>The <strong>Internet</strong> is a global network of interconnected computer networks that
+  communicate using a common set of protocols (TCP/IP). It allows computers anywhere in the
+  world to exchange data, enabling services such as the World Wide Web, email, and file transfer.</p>
+  <div class="diagram">
+[Computer A] ---- [Router/ISP] ---- [Internet Backbone] ---- [Router/ISP] ---- [Computer B]
+  </div>
+</section>
+
+<section id="network">
+  <h2>2. Fundamental Computer Network Concepts</h2>
+  <ul>
+    <li><strong>Node:</strong> Any device connected to the network (computer, server, printer).</li>
+    <li><strong>IP Address:</strong> A unique numerical label assigned to each device on a network.</li>
+    <li><strong>Protocol:</strong> A set of rules governing data exchange, e.g. TCP/IP, HTTP, FTP.</li>
+    <li><strong>LAN / WAN:</strong> Local Area Network (small area) vs Wide Area Network (large, e.g. the Internet).</li>
+    <li><strong>Bandwidth:</strong> The maximum data transfer rate of a network connection.</li>
+  </ul>
+</section>
+
+<section id="url">
+  <h2>3. URL and its Structure</h2>
+  <p>A <strong>URL (Uniform Resource Locator)</strong> is the address used to locate a resource on the web.</p>
+  <div class="diagram">
+https://www.kpriet.ac.in:443/admissions/apply.html?year=2026#form
+  |         |            |    |          |          |        |
+scheme    subdomain    domain port      path      query   fragment
+  </div>
+  <table>
+    <tr><th>Component</th><th>Example</th><th>Purpose</th></tr>
+    <tr><td>Scheme</td><td>https</td><td>Protocol used to access the resource</td></tr>
+    <tr><td>Domain</td><td>kpriet.ac.in</td><td>Identifies the host server</td></tr>
+    <tr><td>Port</td><td>443</td><td>Communication endpoint (default for HTTPS)</td></tr>
+    <tr><td>Path</td><td>/admissions/apply.html</td><td>Location of the resource on server</td></tr>
+    <tr><td>Query</td><td>?year=2026</td><td>Extra parameters sent to server</td></tr>
+  </table>
+</section>
+
+<section id="domain">
+  <h2>4. Domain Name</h2>
+  <p>A <strong>Domain Name</strong> is a human-readable address (e.g. <em>kpriet.ac.in</em>) that maps
+  to a numeric IP address via the <strong>Domain Name System (DNS)</strong>, so users don't have to
+  remember IP addresses.</p>
+  <div class="diagram">
+User types "kpriet.ac.in" --> DNS Server looks up IP --> Browser connects to 103.21.58.10
+  </div>
+</section>
+
+<section id="browserserver">
+  <h2>5. Web Browsers and Web Servers</h2>
+  <p><strong>Web Browser:</strong> Client software (Chrome, Firefox, Edge) used to request and
+  display web pages.</p>
+  <p><strong>Web Server:</strong> Software/hardware (Apache, Nginx, IIS) that stores web pages
+  and responds to browser requests.</p>
+</section>
+
+<section id="working">
+  <h2>6. Working Principle of a Website</h2>
+  <div class="diagram">
+1. Browser sends HTTP request  ---->  Web Server
+2. Server processes request (static file or runs server-side script)
+3. Server sends HTTP response (HTML/CSS/JS/data)  ---->  Browser
+4. Browser renders the page for the user
+  </div>
+</section>
+
+<section id="clientserver">
+  <h2>7. Client-side vs Server-side Scripting</h2>
+  <table>
+    <tr><th>Aspect</th><th>Client-side</th><th>Server-side</th></tr>
+    <tr><td>Executes on</td><td>User's browser</td><td>Web server</td></tr>
+    <tr><td>Languages</td><td>HTML, CSS, JavaScript</td><td>PHP, Node.js, Python, Java</td></tr>
+    <tr><td>Use case</td><td>UI interactivity, validation</td><td>Database access, business logic</td></tr>
+    <tr><td>Visibility</td><td>Source visible to user</td><td>Source hidden from user</td></tr>
+  </table>
+</section>
+
+<footer>
+  <p>Prepared for U21CS501 Web Technology - Assignment 1, Task 1</p>
+</footer>
+
+</body>
+</html>

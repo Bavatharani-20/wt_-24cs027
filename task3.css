@@ -1,0 +1,177 @@
+/* Task 3: CSS3 for Fashion Store Homepage
+   Demonstrates: Backgrounds & Borders, Text Effects, CSS Animations,
+   Multiple Column Layout, UI Design Principles */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  color: #2b2b2b;
+}
+
+/* ---- Background & Text Effects: Hero section ---- */
+.hero {
+  background: linear-gradient(120deg, #ff6f91, #845ec2 60%, #4b4453);
+  background-size: 200% 200%;
+  animation: gradientShift 8s ease infinite; /* CSS Animation */
+  color: #fff;
+  min-height: 480px;
+  padding-bottom: 40px;
+}
+
+@keyframes gradientShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.logo {
+  font-size: 1.6em;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.3); /* Text effect */
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav-links a:hover { color: #ffe3ec; }
+
+.hero-content {
+  text-align: center;
+  margin-top: 70px;
+  padding: 0 20px;
+}
+
+/* Animated, gradient-clipped title text effect */
+.animated-title {
+  font-size: 3em;
+  font-weight: 800;
+  background: linear-gradient(90deg, #fff, #ffe3ec, #fff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+  to { background-position: 200% center; }
+}
+
+.hero-content p {
+  margin: 15px 0 25px;
+  font-size: 1.1em;
+  opacity: 0.9;
+}
+
+.cta-btn {
+  padding: 14px 32px;
+  border: 2px solid #fff;   /* Border styling */
+  border-radius: 30px;
+  background: transparent;
+  color: #fff;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.cta-btn:hover {
+  background: #fff;
+  color: #845ec2;
+  transform: translateY(-3px);
+}
+
+/* ---- Features section ---- */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 40px 20px;
+  background: #f9f6fb; /* Background color */
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: #fff;
+  border: 1px solid #e5e0ea;
+  border-radius: 10px;
+  padding: 20px 25px;
+  text-align: center;
+  min-width: 200px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+.feature-card h3 { color: #845ec2; margin-bottom: 8px; }
+
+/* ---- Collection section: Multi-column layout ---- */
+.collection {
+  padding: 50px 40px;
+  text-align: center;
+}
+.collection h2 {
+  margin-bottom: 30px;
+  font-size: 2em;
+  color: #4b4453;
+}
+
+.columns {
+  column-count: 4;      /* Multiple Column Layout property */
+  column-gap: 20px;
+}
+
+.product-card {
+  break-inside: avoid;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.07);
+  transition: transform 0.3s;
+}
+.product-card:hover { transform: scale(1.03); }
+
+.product-img {
+  height: 180px;
+  background: linear-gradient(135deg, #ffb6c1, #845ec2);
+}
+.img1 { background: linear-gradient(135deg, #ffc75f, #ff6f91); }
+.img2 { background: linear-gradient(135deg, #f9a8d4, #845ec2); }
+.img3 { background: linear-gradient(135deg, #4bc6ff, #6a5acd); }
+.img4 { background: linear-gradient(135deg, #b2f7ef, #4b4453); }
+
+.product-card h4 { margin: 12px 0 4px; }
+.product-card p { color: #888; margin-bottom: 15px; }
+
+.site-footer {
+  background: #2b2b2b;
+  color: #ccc;
+  text-align: center;
+  padding: 18px;
+}
+
+/* Responsive: fewer columns on small screens (UI design principle - consistency & responsiveness) */
+@media (max-width: 900px) {
+  .columns { column-count: 2; }
+}
+@media (max-width: 500px) {
+  .columns { column-count: 1; }
+  .animated-title { font-size: 2em; }
+  .nav-links { display: none; }
+}

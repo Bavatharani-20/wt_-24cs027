@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<!-- Task 2: Responsive Student Admission Form (HTML5 + CSS3) -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- for responsiveness -->
+<title>Student Admission Form</title>
+<link rel="stylesheet" href="task2.css">
+</head>
+<body>
+
+<div class="form-container">
+  <h1>College Admission Form 2026-2027</h1>
+
+  <!-- Media element: college logo/banner image -->
+  <img src="https://via.placeholder.com/700x150.png?text=College+Banner"
+       alt="College Banner" class="banner-img">
+
+  <form action="#" method="post">
+
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <div class="form-row">
+        <label for="fname">Full Name</label>
+        <!-- text input type -->
+        <input type="text" id="fname" name="fname" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-row">
+        <label for="dob">Date of Birth</label>
+        <!-- date input type -->
+        <input type="date" id="dob" name="dob" required>
+      </div>
+
+      <div class="form-row">
+        <label for="gender">Gender</label>
+        <!-- radio input type -->
+        <span class="radio-group">
+          <input type="radio" id="male" name="gender" value="male"><label for="male" class="inline">Male</label>
+          <input type="radio" id="female" name="gender" value="female"><label for="female" class="inline">Female</label>
+          <input type="radio" id="other" name="gender" value="other"><label for="other" class="inline">Other</label>
+        </span>
+      </div>
+
+      <div class="form-row">
+        <label for="email">Email</label>
+        <!-- email input type -->
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="form-row">
+        <label for="phone">Phone Number</label>
+        <!-- tel input type -->
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required>
+      </div>
+
+      <div class="form-row">
+        <label for="photo">Upload Photo</label>
+        <!-- file input type -->
+        <input type="file" id="photo" name="photo" accept="image/*">
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Academic Details</legend>
+
+      <div class="form-row">
+        <label for="course">Course Applying For</label>
+        <!-- select dropdown -->
+        <select id="course" name="course" required>
+          <option value="">-- Select Course --</option>
+          <option value="cse">B.E. Computer Science</option>
+          <option value="ece">B.E. Electronics &amp; Communication</option>
+          <option value="mech">B.E. Mechanical</option>
+          <option value="it">B.Tech Information Technology</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="marks">Marks Percentage</label>
+        <!-- number input type with range restriction -->
+        <input type="number" id="marks" name="marks" min="0" max="100" step="0.01" required>
+      </div>
+
+      <div class="form-row">
+        <label for="dob-range">Preferred Joining Date</label>
+        <!-- range input type -->
+        <input type="range" id="pref" name="pref" min="1" max="30" value="15">
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Additional Information</legend>
+
+      <div class="form-row">
+        <label for="address">Address</label>
+        <!-- textarea -->
+        <textarea id="address" name="address" rows="3" placeholder="Enter your address"></textarea>
+      </div>
+
+      <div class="form-row checkbox-row">
+        <!-- checkbox input type -->
+        <input type="checkbox" id="hostel" name="hostel">
+        <label for="hostel" class="inline">I require hostel accommodation</label>
+      </div>
+
+      <div class="form-row checkbox-row">
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms" class="inline">I agree to the terms and conditions</label>
+      </div>
+
+      <!-- Media element: instructional video -->
+      <div class="form-row">
+        <label>Admission Process Video</label>
+        <video width="100%" controls>
+          <source src="admission-guide.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <!-- Media element: audio -->
+      <div class="form-row">
+        <label>Welcome Audio Message</label>
+        <audio controls>
+          <source src="welcome.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+      </div>
+    </fieldset>
+
+    <div class="form-row">
+      <button type="submit">Submit Application</button>
+      <button type="reset">Clear Form</button>
+    </div>
+
+  </form>
+</div>
+
+</body>
+</html>

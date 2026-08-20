@@ -1,0 +1,150 @@
+/* Task 2: CSS3 for Student Admission Form
+   Demonstrates: CSS3 selectors, Box Model, Responsive UI */
+
+/* Universal selector - resets box model for consistent sizing */
+* {
+  box-sizing: border-box; /* Box Model: width includes padding+border */
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #e8f0fe, #f7f9fc);
+  padding: 20px;
+}
+
+/* Class selector */
+.form-container {
+  max-width: 750px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 30px;              /* Box Model: padding */
+  border: 1px solid #d0d7e2;  /* Box Model: border */
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Type selector */
+h1 {
+  text-align: center;
+  color: #1b3a57;
+  margin-bottom: 20px;
+  font-size: 1.6em;
+}
+
+.banner-img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+fieldset {
+  border: 1px solid #cdd7e1;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  padding: 15px 20px;
+}
+
+legend {
+  font-weight: bold;
+  color: #274b6d;
+  padding: 0 8px;
+}
+
+.form-row {
+  margin-bottom: 15px;
+}
+
+/* Attribute selector - targets specific input types */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+input[type="file"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #b7c2d0;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+/* Pseudo-class selector - focus state */
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #1b3a57;
+  box-shadow: 0 0 4px rgba(27,58,87,0.4);
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Descendant selector for inline radio/checkbox labels */
+.radio-group label.inline,
+.checkbox-row label.inline {
+  display: inline;
+  font-weight: normal;
+  margin-right: 15px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox-row input {
+  width: auto;
+}
+
+button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+/* Pseudo-class + type selector combination */
+button[type="submit"] {
+  background: #1b3a57;
+  color: #fff;
+}
+button[type="submit"]:hover {
+  background: #274b6d;
+}
+
+button[type="reset"] {
+  background: #e0e0e0;
+  color: #333;
+}
+button[type="reset"]:hover {
+  background: #cfcfcf;
+}
+
+/* Responsive User Interface using media queries */
+@media (max-width: 600px) {
+  .form-container {
+    padding: 18px;
+  }
+  h1 {
+    font-size: 1.3em;
+  }
+  .radio-group label.inline,
+  .checkbox-row label.inline {
+    display: block;
+    margin: 4px 0;
+  }
+  button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
